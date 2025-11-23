@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,100..900,0..100,0..1;1,9..144,100..900,0..100,0..1&family=Playwrite+CU:wght@100..400&display=swap');
+
+:root {
+    --bs-info: #ff639a;}
+
+body {
+    font-family: "Fraunces", serif !important;
+}
+h1,h2,h3,.navbar-brand{
+     font-family: "Playwrite CU", cursive !important;
+}
+.navbar-brand{
+   font-size: 1.5em;
+   color: #F5EFEB !important;
+}
+#historia{
+    background-color: #F5EFEB;
+}
+
+#navbar,.bg-primary{
+    background-color: #2F4156!important; /*!improtant se usa para que se sobreescriba el html de boostrap*/
+}
+
+#equipo{
+    background-color:#ebf4fa !important;
+}
+
+#servicios{
+    background-color: #fff9f5 !important; 
+}
+
+#opiniones{
+    background-color: #FFE1E6 !important; 
+}
+
+h2.fw-bold{
+    color:#2F4156 !important;
+}
+
+#tarea{
+    color:#ff94b9!important;
+}
+#nombre{
+    color:#ff639a!important;
+}
+
+#equipo .card-body{
+    background-color: #fff9f5 !important; 
+    border-radius: 5px
+}
+
+.bi{
+    color:#ff639a!important;
+}
+#Img{
+    width: 50%;
+    height: auto;
+    margin: 1em;
+}
+a{
+   color: white;
+   text-decoration: none;
+}
+.btn-outline-info{
+    border-color: var(--bs-info);
+    color: var(--bs-info);
+}
